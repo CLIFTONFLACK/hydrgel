@@ -927,6 +927,17 @@ export const NEWS: NewsItem[] = [
     source: 'Phys.org (Dalhousie University)',
     url: 'https://phys.org/news/2026-11-drought-revealed-waterrich-nova-scotia.html',
   },
+  {
+    id: '2026-11-26-global-surface-water-decline-2023-24',
+    date: '2026-11-26',
+    title: 'Global rivers and lakes shrank sharply in 2023 and 2024, international study finds',
+    summary:
+      'A study led by the Chinese Academy of Sciences found river flows about 5.7% below normal and lake and reservoir storage down 9.5% across 2023 and 2024, the largest synchronised fall in surface water since at least 1991. South America was hit hardest, even where floods struck.',
+    category: 'Research',
+    region: 'Global, South America',
+    source: 'The Guardian',
+    url: 'https://www.theguardian.com/environment/2026/nov/26/water-levels-fall-rivers-lakes-reservoirs-global-study',
+  },
 ]
 
 /**
