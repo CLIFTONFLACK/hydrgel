@@ -938,6 +938,17 @@ export const NEWS: NewsItem[] = [
     source: 'The Guardian',
     url: 'https://www.theguardian.com/environment/2026/nov/26/water-levels-fall-rivers-lakes-reservoirs-global-study',
   },
+  {
+    id: '2026-11-30-peru-ecuador-el-nino-floods',
+    date: '2026-11-30',
+    title: 'El Niño downpours flood cities in Peru and Ecuador, with sewers bursting in Manta',
+    summary:
+      'Heavy rain linked to an exceptionally strong El Niño flooded Piura in Peru and Manta in Ecuador. Some 2,000 families are affected in Piura, while Ecuador reports 34 deaths and 47,000 people affected. Both countries are among several in Latin America that have declared national emergencies.',
+    category: 'Crisis',
+    region: 'Peru, Ecuador',
+    source: 'Phys.org (AFP)',
+    url: 'https://phys.org/news/2026-11-el-niolinked-deluges-cities-peru.html',
+  },
 ]
 
 /**
