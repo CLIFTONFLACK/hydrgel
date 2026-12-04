@@ -949,6 +949,17 @@ export const NEWS: NewsItem[] = [
     source: 'Phys.org (AFP)',
     url: 'https://phys.org/news/2026-11-el-niolinked-deluges-cities-peru.html',
   },
+  {
+    id: '2026-11-29-un-water-conference-abu-dhabi-preview',
+    date: '2026-11-29',
+    title: 'UN Water Conference opens in Abu Dhabi on 8 December with no SDG 6 target on track',
+    summary:
+      'UN News sets out why governments, experts and NGOs meet in Abu Dhabi from 8 to 10 December. An estimated 2.1 billion people lack safely managed drinking water, and none of the SDG 6 targets is on track. At the current pace, about two billion will still lack it in 2030.',
+    category: 'Policy',
+    region: 'Global',
+    source: 'UN News',
+    url: 'https://news.un.org/en/story/2026/11/1168890',
+  },
 ]
 
 /**
