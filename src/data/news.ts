@@ -960,6 +960,17 @@ export const NEWS: NewsItem[] = [
     source: 'UN News',
     url: 'https://news.un.org/en/story/2026/11/1168890',
   },
+  {
+    id: '2026-11-30-intermittent-supply-unpredictability-child-diarrhoea-india',
+    date: '2026-11-30',
+    title: 'Missed delivery days, not late hours, tied to child diarrhoea in Indian city',
+    summary:
+      'A Nature Water analysis of nearly 2,000 households in Hubli–Dharwad, India, found children under five had 47% greater odds of diarrhoea when piped water arrived on the wrong day. Delays of hours made no clear difference, and predictable intermittent supply looked similar to continuous supply.',
+    category: 'Research',
+    region: 'India',
+    source: 'Nature Water',
+    url: 'https://www.nature.com/articles/s44221-026-00744-4',
+  },
 ]
 
 /**
