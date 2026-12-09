@@ -971,6 +971,17 @@ export const NEWS: NewsItem[] = [
     source: 'Nature Water',
     url: 'https://www.nature.com/articles/s44221-026-00744-4',
   },
+  {
+    id: '2026-12-07-unu-global-burden-water-insecurity',
+    date: '2026-12-07',
+    title: 'First global survey-based estimate finds 909 million people water insecure',
+    summary:
+      'A report released at the UN Water Conference in Abu Dhabi estimates that 909 million people aged 15 or older, or 14.7 per cent, face water problems that disrupt daily life. It is the first global estimate built on people\'s own reported experiences, and prevalence was eight times higher in the lowest-income group.',
+    category: 'Research',
+    region: 'Global',
+    source: 'Phys.org (Northwestern University)',
+    url: 'https://phys.org/news/2026-12-billion-struggle.html',
+  },
 ]
 
 /**
