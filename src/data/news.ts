@@ -982,6 +982,17 @@ export const NEWS: NewsItem[] = [
     source: 'Phys.org (Northwestern University)',
     url: 'https://phys.org/news/2026-12-billion-struggle.html',
   },
+  {
+    id: '2026-12-09-paraguay-storm-800000-without-drinking-water',
+    date: '2026-12-09',
+    title: 'Paraguay storm kills 11 and leaves 800,000 around Asunción without drinking water',
+    summary:
+      'A severe thunderstorm killed at least 11 people in Paraguay and cut power to 80 per cent of the Asunción metropolitan area. The state electricity utility says about 800,000 people in the capital lack drinking water. President Pedro Alliana declared a 30-day emergency covering Asunción and five departments.',
+    category: 'Crisis',
+    region: 'Paraguay',
+    source: 'Al Jazeera',
+    url: 'https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss',
+  },
 ]
 
 /**
