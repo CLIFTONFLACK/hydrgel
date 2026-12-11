@@ -8,14 +8,19 @@ import {
   ProofStrip,
 } from '../../components/Focus'
 import RevealHero from '../../components/RevealHero'
+import { VideoModal, VideoThumbnail } from '../../components/HomeVideo'
 import { FOCUSES } from '../../data/focus'
 import { MILESTONES } from '../../data/investor'
 import { useDocumentMeta } from '../../hooks/useDocumentMeta'
+import { useFirstVisitVideo } from '../../hooks/useFirstVisitVideo'
 
 /*
   One message and three doors: consumer, corporate and humanitarian. The
-  disaster stats, video and HYDRLAB copy live on /humanitarian, where the
-  reader who needs them lands.
+  disaster stats, the field video and HYDRLAB copy live on /humanitarian,
+  where the reader who needs them lands.
+
+  The short film opens once as a popup for a new visitor, and its thumbnail
+  sits under the three steps in How it works.
 
   Below the doors the page makes the investment case in the order an investor
   checks it: what is protected, what is proven, where the company is. The
@@ -28,8 +33,11 @@ export default function Home() {
     'HYDRGEL is a patented, reusable water purification pouch. Fill, wait 3 minutes, drink. For travellers, for brands and for humanitarian relief.',
     '/',
   )
+  const video = useFirstVisitVideo()
   return (
     <main id="main">
+      {video.open && <VideoModal autoplay={video.autoplay} onClose={video.close} />}
+
       <RevealHero />
 
       <ProofStrip />
@@ -65,7 +73,9 @@ export default function Home() {
 
       <Pillars tone="white" />
 
-      <HowItWorks tone="sunken" />
+      <HowItWorks tone="sunken">
+        <VideoThumbnail onPlay={video.play} />
+      </HowItWorks>
 
       <Section id="evidence">
         <SectionHeading
