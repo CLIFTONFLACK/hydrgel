@@ -68,10 +68,11 @@ export const PILLARS: Pillar[] = [
   },
 ]
 
+/** Each body fits on one line beside the pouch image on desktop. Keep them short. */
 export const HOW_IT_WORKS = [
-  { step: '1', title: 'Fill', body: 'Fill the pouch from a tap or container. A stretch-fit connector fits most taps.' },
-  { step: '2', title: 'Treat', body: 'Wait 3 minutes while the hydrogel sachet treats the water inside the pouch.' },
-  { step: '3', title: 'Drink', body: 'Drink straight from the spout. Refill and use the pouch again.' },
+  { step: '1', title: 'Fill', body: 'Fill from a tap or container. Fits most taps.' },
+  { step: '2', title: 'Treat', body: 'Wait 3 minutes while the gel treats the water.' },
+  { step: '3', title: 'Drink', body: 'Drink from the spout. Refill and reuse.' },
 ]
 
 export interface Focus {
