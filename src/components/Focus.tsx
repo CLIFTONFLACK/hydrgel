@@ -359,8 +359,17 @@ function SloganRow() {
   )
 }
 
-/** Fill, treat, drink, beside the exploded pouch schematic. */
-export function HowItWorks({ tone = 'white' }: { tone?: 'white' | 'sunken' }) {
+/**
+ * Fill, treat, drink, beside the exploded pouch schematic. `children` goes
+ * under the steps; the home page puts the film there.
+ */
+export function HowItWorks({
+  tone = 'white',
+  children,
+}: {
+  tone?: 'white' | 'sunken'
+  children?: ReactNode
+}) {
   return (
     <Section id="how-it-works" tone={tone}>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
@@ -387,6 +396,7 @@ export function HowItWorks({ tone = 'white' }: { tone?: 'white' | 'sunken' }) {
               </li>
             ))}
           </ol>
+          {children && <div className="mt-10">{children}</div>}
         </div>
       </div>
     </Section>

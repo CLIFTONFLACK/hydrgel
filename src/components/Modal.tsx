@@ -25,7 +25,8 @@ export default function Modal({
   /** Optional gradient classes for the top rule. */
   accent?: string
   children: ReactNode
-  size?: 'md' | 'lg'
+  /** `xl` is for media, such as a 16:9 video, that needs the width. */
+  size?: 'md' | 'lg' | 'xl'
 }) {
   const panelRef = useRef<HTMLDivElement>(null)
   const closeRef = useRef<HTMLButtonElement>(null)
@@ -96,7 +97,7 @@ export default function Modal({
       <div
         ref={panelRef}
         className={`relative bg-white w-full ${
-          size === 'md' ? 'sm:max-w-lg' : 'sm:max-w-2xl'
+          size === 'md' ? 'sm:max-w-lg' : size === 'xl' ? 'sm:max-w-4xl' : 'sm:max-w-2xl'
         } max-h-[92vh] sm:max-h-[85vh] rounded-t-2xl sm:rounded-2xl shadow-xl flex flex-col overflow-hidden`}
       >
         {accent && <div className={`h-2 flex-shrink-0 bg-gradient-to-r ${accent}`} />}
