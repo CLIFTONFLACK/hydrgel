@@ -371,7 +371,8 @@ export function HowItWorks({
   children?: ReactNode
 }) {
   return (
-    <Section id="how-it-works" tone={tone}>
+    // Tighter from lg, so the whole section fits one screen down to 1024x768.
+    <Section id="how-it-works" tone={tone} className="lg:py-16">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
         <img
           src="/images/focus/how-it-works.webp"
@@ -396,7 +397,7 @@ export function HowItWorks({
               </li>
             ))}
           </ol>
-          {children && <div className="mt-10">{children}</div>}
+          {children && <div className="mt-8">{children}</div>}
         </div>
       </div>
     </Section>

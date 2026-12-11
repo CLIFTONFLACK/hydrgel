@@ -72,37 +72,43 @@ export function VideoModal({ autoplay, onClose }: { autoplay: boolean; onClose: 
   )
 }
 
-/** A thumbnail of the film that opens the dialog. */
+/**
+ * A compact card that opens the film: a small thumbnail beside the title.
+ *
+ * It sits under the three steps in How it works. A full-width thumbnail there
+ * made the text column 730 px tall beside a 512 px diagram, and pushed the
+ * section past one screen. At this size the column matches the diagram.
+ */
 export function VideoThumbnail({ onPlay }: { onPlay: () => void }) {
   return (
-    <figure>
-      <button
-        type="button"
-        onClick={onPlay}
-        aria-label={`Play the film: ${HOME_VIDEO.title}`}
-        className="group relative block w-full overflow-hidden rounded-2xl shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600"
-      >
+    <button
+      type="button"
+      onClick={onPlay}
+      className="group flex w-full items-center gap-4 sm:gap-5 rounded-2xl border border-gray-200 bg-white p-3 text-left transition-shadow duration-200 hover:border-blue-300 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600"
+    >
+      <span className="relative w-[45%] sm:w-56 flex-shrink-0 overflow-hidden rounded-xl">
         <img
           src={HOME_VIDEO.thumbnail}
           alt=""
           width={1280}
           height={720}
           loading="lazy"
-          className="w-full aspect-video object-cover transition-transform duration-300 group-hover:scale-[1.02] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+          className="block w-full aspect-video object-cover transition-transform duration-300 group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
         />
-        <span
-          className="absolute inset-0 bg-slate-950/20 transition-colors group-hover:bg-slate-950/10"
-          aria-hidden="true"
-        />
-        <span className="absolute inset-0 flex items-center justify-center" aria-hidden="true">
-          <span className="flex h-16 w-16 items-center justify-center rounded-full bg-white/95 shadow-lg transition-transform group-hover:scale-110 motion-reduce:transition-none motion-reduce:group-hover:scale-100">
-            <Play className="h-7 w-7 translate-x-0.5 text-blue-600" fill="currentColor" />
+        <span className="absolute inset-0 flex items-center justify-center bg-slate-950/20" aria-hidden="true">
+          <span className="flex h-11 w-11 items-center justify-center rounded-full bg-white/95 shadow-lg transition-transform group-hover:scale-110 motion-reduce:transition-none motion-reduce:group-hover:scale-100">
+            <Play className="h-5 w-5 translate-x-0.5 text-blue-600" fill="currentColor" />
           </span>
         </span>
-      </button>
-      <figcaption className="mt-3 text-sm text-gray-600">
-        <span className="font-semibold text-gray-900">Watch the film:</span> {HOME_VIDEO.title}
-      </figcaption>
-    </figure>
+      </span>
+      <span className="min-w-0 pr-2">
+        <span className="block text-xs font-semibold uppercase tracking-wider text-green-700">Watch the film</span>
+        <span className="mt-1 block font-semibold text-gray-900 leading-snug">{HOME_VIDEO.title}</span>
+        <span className="mt-2 hidden sm:inline-flex items-center gap-1.5 text-sm font-medium text-blue-600 group-hover:text-blue-700">
+          Play the film
+          <Play className="h-3.5 w-3.5" fill="currentColor" aria-hidden="true" />
+        </span>
+      </span>
+    </button>
   )
 }
