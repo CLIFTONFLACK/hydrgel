@@ -993,6 +993,17 @@ export const NEWS: NewsItem[] = [
     source: 'Al Jazeera',
     url: 'https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss',
   },
+  {
+    id: '2026-12-10-un-water-conference-closes-abu-dhabi',
+    date: '2026-12-10',
+    title: 'UN Water Conference closes in Abu Dhabi with billions in pledges and a call for delivery',
+    summary:
+      'The UN Water Conference in Abu Dhabi closed on 10 December with financing and partnerships announced, including $43.2 billion from the UAE for water and sanitation projects. Speakers said SDG 6 needs about $1 trillion a year, and that the test now is turning pledges into results.',
+    category: 'Policy',
+    region: 'Global',
+    source: 'UN News',
+    url: 'https://news.un.org/en/story/2026/12/1168977',
+  },
 ]
 
 /**
