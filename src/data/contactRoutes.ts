@@ -133,7 +133,7 @@ export const CONTACT_ROUTES: ContactRoute[] = [
     who: 'Research, manufacturing, distribution',
     body: 'Questions on the cryogel platform, formulation, testing, manufacturing or distribution partnerships.',
     formIntro:
-      'This reaches our CTO directly. Technical detail is welcome — it saves a round trip.',
+      'This reaches our CTO directly. Technical detail is welcome and saves a round trip.',
     email: 'ruzbeh@hydrgel.com',
     subject: 'HYDRGEL technical enquiry',
     cta: 'Contact the CTO',

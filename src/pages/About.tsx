@@ -21,16 +21,16 @@ const OFFERINGS = [
     Icon: ContainerIcon,
     phase: 'Phase two',
     title: 'HYDRLAB',
-    body: 'A container-based laboratory and production unit, rapidly deployed to disaster zones. HYDRLAB analyses local water threats and produces customised HYDRGEL pouches on site within hours.',
+    body: 'A container-based laboratory and production unit for disaster zones. It is designed to analyse local water threats and produce customised HYDRGEL pouches on site within hours.',
     image: '/images/manu.jpg',
     alt: 'HYDRLAB container-based mobile laboratory and production unit',
   },
 ]
 
 const PRINCIPLES = [
-  'Purification happens in the gel, not across a membrane — so the formulation adapts to local contamination rather than assuming a single threat.',
+  'Purification happens in the gel, not across a membrane, so the formulation can be adapted to local contamination instead of assuming a single threat.',
   'No power, no replacement filters, no maintenance. Nothing that a closed border or a failed grid can switch off.',
-  'Ship grams, not litres. Moving purification to where people are beats moving water to them.',
+  'Ship grams, not litres. It is easier to move purification to people than to move water to them.',
 ]
 
 export default function About() {
@@ -49,7 +49,7 @@ export default function About() {
           eyebrow="About HYDRGEL"
           title="Ending the world’s thirst"
           accent="thirst"
-          lede="HYDRGEL is at the forefront of addressing global water insecurity with pioneering cryogel technology. Our mission is to provide safe, drinkable water to the billions of people who face water challenges — in everyday life and in crisis."
+          lede="2.1 billion people lack safely managed drinking water (WHO/UNICEF, 2025), and floods, pollution and conflict keep cutting supply. HYDRGEL is a Singapore company building a patented cryogel pouch that treats water with no power and no replacement filters."
           image="/images/focus/hero-reveal.webp"
           alt="A HYDRGEL pouch standing in a pool of clear water"
         />
@@ -58,7 +58,7 @@ export default function About() {
           <SectionHeading
             eyebrow="Origin"
             title="Born from a university, built by operators"
-            lede="HYDRGEL emerged from a collaboration between the Singapore Deep-Tech Alliance and Nanyang Technological University — a venture-build model that pairs breakthrough research with founders who have commercialised technology before."
+            lede="HYDRGEL came out of a venture-build between the Singapore Deep-Tech Alliance and Nanyang Technological University. The model pairs university research with founders who have taken technology to market before."
           />
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
@@ -72,7 +72,7 @@ export default function About() {
               },
               {
                 k: 'The company',
-                v: 'Incorporated in Singapore in June 2024 to take the technology from proven laboratory result into the field.',
+                v: 'Incorporated in Singapore in June 2024 to take the technology from a laboratory result on bacteria into field pilots.',
               },
             ].map((x) => (
               <div key={x.k} className="bg-white border rounded-2xl p-6">
@@ -84,7 +84,7 @@ export default function About() {
         </Section>
 
         <Section>
-          <SectionHeading eyebrow="What we do" title="Core offerings" />
+          <SectionHeading eyebrow="What we do" title="Two products, two phases" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {OFFERINGS.map(({ Icon, phase, title, body, image, alt }) => (
               <div key={title} className="border rounded-2xl overflow-hidden flex flex-col">

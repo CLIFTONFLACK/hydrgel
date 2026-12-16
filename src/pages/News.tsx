@@ -28,7 +28,7 @@ function formatDate(iso: string) {
 export default function News() {
   useDocumentMeta(
     'Water Security Newsroom | HYDRGEL',
-    'Crises, research, regulation and investment shaping global water security — with links to every primary source.',
+    'Crises, research, regulation and investment shaping global water security, with links to every primary source.',
     '/news',
   )
   const [year, setYear] = useState<string>(ALL)

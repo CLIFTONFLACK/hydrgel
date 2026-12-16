@@ -55,7 +55,7 @@ const RESPONDER_POINTS = [
   },
   {
     title: 'Conflict zones',
-    body: 'Where supply lines are cut, a pouch that treats local water removes the need to truck bottled water in.',
+    body: 'Where supply lines are cut, a pouch that treats local water cuts the need to truck bottled water in.',
   },
   {
     title: 'Off-grid teams',
@@ -74,7 +74,7 @@ export default function Humanitarian() {
       <FocusHero
         eyebrow="Humanitarian"
         title="Drinkable water at the point of need"
-        lede="Clean drinking water is a right, not a luxury. HYDRGEL pouches treat local water where people are, instead of shipping bottled water to them."
+        lede="When floods, storms or conflict cut the supply, bottled water has to be trucked in. HYDRGEL pouches treat the local water where people already are, so the pouch travels instead of the water."
         image="/images/boy.jpg"
         alt="Illustration of a child holding a HYDRGEL water pouch"
         imageNote={ILLUSTRATIVE_NOTICE}
@@ -125,7 +125,7 @@ export default function Humanitarian() {
       </Section>
 
       <Section>
-        <SectionHeading eyebrow="First response" title="Where HYDRGEL is needed" />
+        <SectionHeading eyebrow="First response" title="Where supply breaks first" />
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {RESPONDER_POINTS.map((p) => (
             <div key={p.title} className="flex items-start gap-4">
@@ -151,12 +151,12 @@ export default function Humanitarian() {
             <SectionHeading
               eyebrow="HYDRLAB"
               title="A lab and production line in a container"
-              lede="HYDRLAB is a fully fitted, container-based laboratory and production facility. Deployed to a relief zone, it analyses the local water and produces HYDRGEL pouches with a formulation matched to it."
+              lede="HYDRLAB is a planned container-based laboratory and production facility. In a relief zone, it would analyse the local water and produce HYDRGEL pouches with a formulation matched to it."
             />
             <p className="text-gray-600">
-              This is where purification diversity matters most: the formulation is set by the water
-              on the ground, not by what was shipped months earlier. HYDRLAB is the second phase of the
-              roadmap, after the current pilot programme.
+              The formulation is set by the water on the ground, not by what was shipped months
+              earlier. That is where purification diversity matters most. HYDRLAB is phase two of
+              the roadmap, after the current pilot programme.
             </p>
           </div>
         </div>
@@ -169,7 +169,7 @@ export default function Humanitarian() {
       <Section>
         <SectionHeading
           eyebrow="Pilot programme"
-          title="Who we are piloting with"
+          title="Who has said they will pilot it"
           lede="These organisations have expressed intent to pilot. They are described by sector and region because none has yet approved public attribution."
         />
         <PilotGrid />

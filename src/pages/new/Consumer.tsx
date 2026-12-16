@@ -28,7 +28,7 @@ const USES = [
   {
     Icon: House,
     title: 'Home preparedness',
-    body: 'A light, reusable pouch for the emergency kit, for when the supply is interrupted.',
+    body: 'Keep a light, reusable pouch in the emergency kit for the day the supply is interrupted.',
   },
 ]
 
@@ -50,7 +50,7 @@ export default function Consumer() {
       <FocusHero
         eyebrow="Consumer"
         title="Clean water wherever you travel"
-        lede="One reusable pouch replaces a trail of plastic bottles. Fill it from a tap, wait 3 minutes, and drink. No power, no pump and no cartridge to replace."
+        lede="Carry bottles, or trust the tap. A reusable HYDRGEL pouch is a third option: fill it from a tap, wait 3 minutes, drink. No power, no pump and no cartridge to replace."
         image="/images/focus/consumer-hero.webp"
         alt="Travellers in an airport carrying and drinking from HYDRGEL pouches"
         imageNote="Concept visual. The pouch is in development."
@@ -67,7 +67,7 @@ export default function Consumer() {
       </FocusHero>
 
       <Section tone="sunken">
-        <SectionHeading eyebrow="Made for" title="Everyday water, anywhere" />
+        <SectionHeading eyebrow="Made for" title="Travel, trails and the emergency kit" />
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {USES.map(({ Icon, title, body }) => (
             <div key={title} className="bg-white rounded-2xl border border-gray-200 p-6">
@@ -83,7 +83,7 @@ export default function Consumer() {
 
       <Pillars
         compact
-        title="What makes the pouch different"
+        title="One pouch in place of a pump, a UV pen and spare cartridges"
         image={{
           src: '/images/focus/pouch-vs-kit.webp',
           alt: 'Concept: on one side a hand pump, a UV pen with batteries, spare cartridges and plastic bottles; on the other a single HYDRGEL pouch and its sachet',
@@ -96,7 +96,7 @@ export default function Consumer() {
         <SectionHeading
           eyebrow="Regional editions"
           title="One pouch, made local"
-          lede="The same pouch in six regional designs. Because the formulation can be adapted, each edition can also be tuned to the water it is most likely to meet."
+          lede="Six regional designs of the same pouch. The formulation can be adapted, so each edition could later be tuned to the water it is most likely to meet, subject to testing."
         />
         <ImageGrid items={REGIONAL_EDITIONS} cols={6} />
         <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -123,8 +123,8 @@ export default function Consumer() {
       <Section tone="sunken">
         <SectionHeading
           eyebrow="The evidence"
-          title="What the lab results show"
-          lede="We publish only what has been tested. Today that is bacteria."
+          title="Tested on bacteria: the lab results"
+          lede="Bacteria is the only contaminant we have tested so far."
         />
         <EfficacyTable />
       </Section>

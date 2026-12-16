@@ -23,21 +23,21 @@ const DRIVERS = [
     bg: 'bg-blue-50',
     color: 'text-blue-500',
     title: 'Pollution',
-    body: 'Industrial waste and environmental neglect are degrading source water faster than treatment capacity is being built.',
+    body: 'Industrial waste and neglect are degrading source water in many regions.',
   },
   {
     Icon: Globe2,
     bg: 'bg-amber-50',
     color: 'text-amber-500',
     title: 'Climate',
-    body: 'Natural disasters and shifting hydrology repeatedly take centralised supply offline, in wildly varied scenarios.',
+    body: 'Disasters and shifting hydrology repeatedly take centralised supply offline.',
   },
   {
     Icon: ShieldCheck,
     bg: 'bg-red-50',
     color: 'text-red-500',
     title: 'Conflict',
-    body: 'Escalating global conflict, including intentional contamination of supply, leaves populations without safe water.',
+    body: 'Conflict, including deliberate contamination of supply, leaves populations without safe water.',
   },
 ]
 
@@ -64,7 +64,7 @@ export default function Investors() {
           eyebrow="Investor information"
           title="Investing in water security"
           accent="water security"
-          lede="A patented, globally scalable water purification platform, licensed exclusively from Nanyang Technological University and built for the point of need — no power, no filters, no ongoing maintenance."
+          lede="A patented water purification platform, licensed exclusively from Nanyang Technological University. It needs no power, no filters and no ongoing maintenance, so it works where centralised supply has failed."
           image="/images/pack.jpg"
           alt="HYDRGEL personal water purification pouches packed in a box"
           facts={HERO_FACTS}
@@ -82,10 +82,10 @@ export default function Investors() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <SectionHeading eyebrow="The opportunity" title="A market defined by failure of supply" />
             <p className="text-lg text-gray-600 max-w-2xl mb-12 leading-relaxed">
-              Water insecurity is among the world's fastest-accelerating humanitarian and economic
-              threats. Some 2.1 billion people lack safely managed drinking water (WHO/UNICEF, 2025), and
-              disasters, pollution and climate stress continue to multiply. Existing solutions
-              cannot adapt to what is actually in the water in front of them.
+              Some 2.1 billion people lack safely managed drinking water (WHO/UNICEF, 2025), and
+              disasters, pollution and climate stress keep taking supply offline. The usual fixes
+              each fall short. Bottled water works anywhere but is costly to move. Pumps and
+              filters are light but fixed to the contaminants they were built for.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {DRIVERS.map(({ Icon, bg, color, title, body }) => (
@@ -203,14 +203,13 @@ export default function Investors() {
         {/* -------------------------------------------------- positioning */}
         <section className="bg-gray-50 py-16 md:py-24">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <SectionHeading eyebrow="Positioning" title="Lower cost per litre than bottled water, and adaptable" />
+            <SectionHeading eyebrow="Positioning" title="Aiming for a lower cost per litre than bottled water, with the same adaptability" />
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
               <CostChart />
               <div>
                 <p className="text-gray-700 mb-4">
-                  Bottled water is the most adaptable incumbent solution — it works regardless of
-                  what is in the local source — but it is also the most expensive and the least
-                  environmentally sustainable, and it requires moving enormous volumes of liquid to
+                  Bottled water is the benchmark. It works whatever is in the local source, but it
+                  is expensive, creates plastic waste and means moving large volumes of liquid to
                   where people are.
                 </p>
                 <p className="text-gray-700">
@@ -233,10 +232,10 @@ export default function Investors() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <SectionHeading eyebrow="Pilot programme" title="Four sectors, four proving grounds" />
             <p className="text-gray-600 max-w-3xl mb-12">
-              The pilot delivers three outcomes that de-risk commercial launch: final design and
-              ergonomic prototypes, field validation data from pilot partners, and conversion of
-              those partners into paying customers. Partners below have expressed intent to
-              participate and are described by sector and region.
+              The pilot has three jobs before commercial launch: finish the design and ergonomic
+              prototypes, collect field validation data, and convert pilot partners into paying
+              customers. The partners below have said they intend to take part. They are described
+              by sector and region only.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {PARTNERS.map((p) => (
@@ -285,8 +284,8 @@ export default function Investors() {
             <SectionHeading eyebrow="Team" title="Operators and inventors" />
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
               <p className="text-lg text-gray-600 leading-relaxed">
-                HYDRGEL pairs the NTU scientists who created the cryogel platform &mdash; Professor
-                Hu Xiao and Dr. Liang Yen Nan &mdash; with founders who have taken technology from
+                HYDRGEL pairs the NTU scientists who created the cryogel platform, Professor
+                Hu Xiao and Dr. Liang Yen Nan, with founders who have taken technology from
                 laboratory to market before. Full biographies, affiliations and the institutions
                 behind the company are on the team page.
               </p>
@@ -332,12 +331,12 @@ export default function Investors() {
               Email the CEO
             </a>
             <p className="mt-8 text-sm text-blue-50">
-              Clifton Flack, CEO —{' '}
+              Clifton Flack, CEO:{' '}
               <a href="mailto:clifton@hydrgel.com" className="underline">
                 clifton@hydrgel.com
               </a>
               <br />
-              Ruzbeh Masani, CTO —{' '}
+              Ruzbeh Masani, CTO:{' '}
               <a href="mailto:ruzbeh@hydrgel.com" className="underline">
                 ruzbeh@hydrgel.com
               </a>

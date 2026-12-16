@@ -31,7 +31,7 @@ export default function Contact() {
           eyebrow="Contact"
           title="Start the right conversation"
           accent="right"
-          lede="Pick the route that matches what you need. Each one asks for the details we would otherwise have to come back for, so the first reply can be a useful one."
+          lede="Pick the route that fits. Each form asks for the details we would otherwise have to chase, so our first reply can be a useful one."
         />
 
         <Section tone="sunken">

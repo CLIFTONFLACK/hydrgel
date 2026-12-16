@@ -19,9 +19,8 @@ export default function Footer() {
               <img src="/images/logo.png" alt="HYDRGEL" width={120} height={32} className="h-8 w-auto" />
             </Link>
             <p className="mt-4 text-sm text-gray-600">
-              Our products are designed to provide safe clean drinking water in various settings,
-              from individual adventure activities to emergency situations requiring rapid access
-              to safe water.
+              Reusable water purification pouches for travel, for brands and for emergency relief.
+              Patented cryogel, no power and no cartridge.
             </p>
           </div>
 
@@ -88,7 +87,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center">
                 <Mail className="h-4 w-4 mr-2 text-blue-500 flex-shrink-0" />
-                <a href="mailto:info@hydrgel.com" className="hover:text-gray-900">INFO@HYDRGEL.COM</a>
+                <a href="mailto:info@hydrgel.com" className="hover:text-gray-900">info@hydrgel.com</a>
               </li>
               <li className="flex items-start">
                 <MapPin className="h-4 w-4 mr-2 mt-1 text-blue-500 flex-shrink-0" />
