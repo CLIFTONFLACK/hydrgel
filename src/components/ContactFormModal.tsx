@@ -114,7 +114,7 @@ export default function ContactFormModal({
           <p className="mt-3 text-gray-600 leading-relaxed max-w-measure mx-auto">
             {status === 'sent' ? (
               <>
-                Thanks — this has reached {route.email}. We answer deployment and partnership
+                Thanks. This has reached {route.email}. We answer deployment and partnership
                 enquiries first, usually within two working days.
               </>
             ) : (

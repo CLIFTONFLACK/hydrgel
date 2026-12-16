@@ -84,7 +84,7 @@ export default function RevealHero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-16 md:pt-40 md:pb-28 md:min-h-[88vh] flex md:items-center">
         <div className="max-w-xl">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-cyan-300">
-            Introducing HYDRGEL
+            2.1 billion people lack safely managed drinking water
           </p>
           {/* Caps come from CSS so screen readers and search see normal text. */}
           <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.05] tracking-tight uppercase text-balance">
@@ -93,9 +93,11 @@ export default function RevealHero() {
             In three minutes.
           </h1>
           <p className="mt-8 text-lg text-slate-200 leading-relaxed max-w-measure">
-            A patented cryogel inside a reusable pouch treats the water while it sits. No power,
-            no pump and no cartridge. One platform for travellers, for brands and for relief.
+            Bottles are heavy and run out. Pumps, UV pens and filters need power, batteries or
+            spare cartridges. HYDRGEL is a reusable pouch with a patented cryogel inside: fill it,
+            wait while the gel treats the water, and drink.
           </p>
+          <p className="mt-3 text-xs text-slate-300">Source: WHO/UNICEF Joint Monitoring Programme, 2025.</p>
           <div className="mt-10 flex flex-col sm:flex-row gap-3">
             <a
               href="#focus"

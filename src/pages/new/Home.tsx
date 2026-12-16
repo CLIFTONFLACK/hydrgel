@@ -43,7 +43,7 @@ export default function Home() {
       <ProofStrip />
 
       <Section id="focus" tone="sunken">
-        <SectionHeading eyebrow="Our focus" title="Who HYDRGEL is for" />
+        <SectionHeading eyebrow="Three problems, one pouch" title="Where safe water runs out" />
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {FOCUSES.map((f) => (
             <Link
@@ -80,8 +80,8 @@ export default function Home() {
       <Section id="evidence">
         <SectionHeading
           eyebrow="The evidence"
-          title="What the lab results show"
-          lede="We publish only what has been tested. Today that is bacteria. Other contaminants are development targets, and are described that way."
+          title="Tested on bacteria: the lab results"
+          lede="Bacteria is the only contaminant we have tested so far. Everything else is a development target and is labelled as one."
         />
         <EfficacyTable />
       </Section>
@@ -91,7 +91,7 @@ export default function Home() {
           <div>
             <p className="text-sm font-semibold uppercase tracking-wider text-cyan-300">For investors</p>
             <h2 className="mt-2 text-3xl md:text-4xl font-bold tracking-tight text-balance">
-              A protected platform, entering its pilot phase
+              Patent granted, licence signed, field pilots next
             </h2>
             <p className="mt-5 text-lg text-slate-200 leading-relaxed max-w-measure">
               The patent is granted and the worldwide licence is exclusive. Laboratory proof of
@@ -143,7 +143,7 @@ export default function Home() {
       <section id="contact" className="bg-blue-600 text-white py-20 md:py-24">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-balance">
-            HYDRGEL is on a mission to end the world's thirst. We invite you to join us.
+            2.1 billion people lack safely managed drinking water. Help us pilot a fix.
           </h2>
           <div className="mt-10 flex flex-col sm:flex-row gap-3 justify-center">
             <Link

@@ -16,7 +16,7 @@ const USES = [
   {
     Icon: Presentation,
     title: 'Events and congresses',
-    body: 'A giveaway people keep. It is clipped to a bag and refilled long after the stand comes down.',
+    body: 'A giveaway designed to be kept: clip it to a bag and refill it long after the stand comes down.',
   },
   {
     Icon: Leaf,
@@ -26,7 +26,7 @@ const USES = [
   {
     Icon: Briefcase,
     title: 'Staff travel',
-    body: 'A travel kit item for employees on the road, in the brand colours of the company sending them.',
+    body: 'A travel-kit item for employees on the road, in your own brand colours.',
   },
   {
     Icon: HardHat,
@@ -39,7 +39,7 @@ const USES = [
 const HERO_FACTS = [
   { value: 'Whole face', label: 'Your brand across the full pouch' },
   { value: 'Your shape', label: 'Custom-shaped pouches' },
-  { value: 'Reusable', label: 'Used every day, not thrown away' },
+  { value: 'Refillable', label: 'Designed to be refilled, not thrown away' },
 ]
 
 export default function Corporate() {
@@ -53,7 +53,7 @@ export default function Corporate() {
       <FocusHero
         eyebrow="Corporate"
         title="Your brand on clean water"
-        lede="HYDRGEL pouches can carry your brand across the whole face, or be made in your shape. It is a reusable, patented product that people use every day, not a logo on a bottle they throw away."
+        lede="A logo on a single-use bottle ends up in the bin. A HYDRGEL pouch is designed to be refilled, so your brand stays in use. It can carry your brand across the whole face or take your shape."
         image="/images/focus/corporate-expo.webp"
         alt="Concept: pouches printed with a placeholder brand handed out at a technology expo stand"
         imageNote={CONCEPT_NOTICE}
@@ -70,7 +70,7 @@ export default function Corporate() {
       </FocusHero>
 
       <Section tone="sunken">
-        <SectionHeading eyebrow="Where it works" title="Built for brands that move people" />
+        <SectionHeading eyebrow="Where it works" title="Four ways a brand puts it to use" />
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {USES.map(({ Icon, title, body }) => (
             <div key={title} className="bg-white rounded-2xl border border-gray-200 p-6">
@@ -86,7 +86,7 @@ export default function Corporate() {
         <SectionHeading
           eyebrow="Co-branded packs"
           title="The whole pouch in your colours"
-          lede="Your identity owns the face of the pack. HYDRGEL sits as a small lockup in the corner."
+          lede="Your identity takes the whole face of the pouch. HYDRGEL appears as a small mark in the corner."
         />
         <ImageGrid items={CO_BRANDED} />
         <ConceptNote />

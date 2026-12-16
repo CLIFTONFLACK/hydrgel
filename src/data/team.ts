@@ -29,7 +29,7 @@ export const FOUNDERS: Person[] = [
     affiliation: 'HYDRGEL PTE. LTD.',
     photo: '/images/team/clifton-flack.jpg',
     bullets: [
-      'Founder and CEO of CiiTECH (UK/Israel), raising $3m and growing the business past £10M+ revenue in consumer wellness brands.',
+      'Founder and CEO of CiiTECH (UK/Israel), raising $3m and growing the business to more than £10M revenue in consumer wellness brands.',
       'COO of SLA Pharma, driving commercialisation of clinically proven gastrointestinal treatments.',
       'Co-founder of iCAN and CannaTech (Israel), raising $4.5m to build global innovation platforms in nutrition.',
       'Led global digital strategy at McCann across multi-million dollar accounts, managing teams of 18+ across Europe, Israel and APAC.',
