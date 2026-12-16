@@ -49,7 +49,7 @@ export default function About() {
           eyebrow="About HYDRGEL"
           title="Ending the world’s thirst"
           accent="thirst"
-          lede="2.1 billion people lack safely managed drinking water (WHO/UNICEF, 2025), and floods, pollution and conflict keep cutting supply. HYDRGEL is a Singapore company building a patented cryogel pouch that treats water with no power and no replacement filters."
+          lede="2.1 billion people lack access to safe drinking water (WHO/UNICEF, 2025), and floods, pollution and conflict keep cutting supply. HYDRGEL is a Singapore company building a patented cryogel pouch that treats water with no power and no replacement filters."
           image="/images/focus/hero-reveal.webp"
           alt="A HYDRGEL pouch standing in a pool of clear water"
         />

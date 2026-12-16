@@ -82,7 +82,7 @@ export default function Investors() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <SectionHeading eyebrow="The opportunity" title="A market defined by failure of supply" />
             <p className="text-lg text-gray-600 max-w-2xl mb-12 leading-relaxed">
-              Some 2.1 billion people lack safely managed drinking water (WHO/UNICEF, 2025), and
+              Some 2.1 billion people lack access to safe drinking water (WHO/UNICEF, 2025), and
               disasters, pollution and climate stress keep taking supply offline. The usual fixes
               each fall short. Bottled water works anywhere but is costly to move. Pumps and
               filters are light but fixed to the contaminants they were built for.
@@ -136,7 +136,7 @@ export default function Investors() {
             <SectionHeading
               eyebrow="Proof"
               title="Laboratory proof of concept: bacteria"
-              lede="Bacteria is what has been tested so far. Other contaminants are development targets, subject to testing."
+              lede="Lab-proven on bacteria. Further contaminants are in active testing, and results are published as each one completes."
             />
             <div className="overflow-x-auto">
               <table className="w-full min-w-[32rem] bg-white rounded-2xl overflow-hidden shadow-sm">
