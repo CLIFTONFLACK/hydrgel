@@ -93,12 +93,7 @@ export default function Home() {
             <h2 className="mt-2 text-3xl md:text-4xl font-bold tracking-tight text-balance">
               Patent granted, licence signed, field pilots next
             </h2>
-            <p className="mt-5 text-lg text-slate-200 leading-relaxed max-w-measure">
-              The patent is granted and the worldwide licence is exclusive. Laboratory proof of
-              concept is complete for bacteria. The pilot programme is the step that turns that into
-              field data and first customers.
-            </p>
-            <p className="mt-4 text-slate-300 leading-relaxed max-w-measure">
+            <p className="mt-5 text-slate-300 leading-relaxed max-w-measure">
               The investor brief covers the market, the technology, the intellectual property, the
               cost position and the team. The full deck is shared on request.
             </p>
