@@ -124,7 +124,7 @@ export default function Consumer() {
         <SectionHeading
           eyebrow="The evidence"
           title="Tested on bacteria: the lab results"
-          lede="Bacteria is the only contaminant we have tested so far."
+          lede="Lab-proven on bacteria. Further contaminants are in active testing."
         />
         <EfficacyTable />
       </Section>

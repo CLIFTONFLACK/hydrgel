@@ -83,8 +83,8 @@ export default function RevealHero() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-16 md:pt-40 md:pb-28 md:min-h-[88vh] flex md:items-center">
         <div className="max-w-xl">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-cyan-300">
-            2.1 billion people lack safely managed drinking water
+          <p className="whitespace-nowrap text-[min(0.875rem,calc((100vw_-_2rem)/34))] sm:text-sm font-semibold uppercase tracking-[0.06em] sm:tracking-[0.16em] text-cyan-300">
+            2.1 billion people lack access to safe drinking water
           </p>
           {/* Caps come from CSS so screen readers and search see normal text. */}
           <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.05] tracking-tight uppercase text-balance">

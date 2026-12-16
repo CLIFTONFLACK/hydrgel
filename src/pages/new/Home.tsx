@@ -81,7 +81,7 @@ export default function Home() {
         <SectionHeading
           eyebrow="The evidence"
           title="Tested on bacteria: the lab results"
-          lede="Bacteria is the only contaminant we have tested so far. Everything else is a development target and is labelled as one."
+          lede="Lab-proven on bacteria. Heavy metals, viruses and protozoa are in active testing, and we publish each result as it completes."
         />
         <EfficacyTable />
       </Section>
@@ -143,7 +143,7 @@ export default function Home() {
       <section id="contact" className="bg-blue-600 text-white py-20 md:py-24">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-balance">
-            2.1 billion people lack safely managed drinking water. Help us pilot a fix.
+            2.1 billion people lack access to safe drinking water. Help us pilot a fix.
           </h2>
           <div className="mt-10 flex flex-col sm:flex-row gap-3 justify-center">
             <Link

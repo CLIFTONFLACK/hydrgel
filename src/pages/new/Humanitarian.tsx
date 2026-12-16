@@ -27,7 +27,7 @@ import { useDocumentMeta } from '../../hooks/useDocumentMeta'
 */
 const STATS = [
   // Same figure as /investors.
-  { value: '2.1bn', label: 'people without safely managed drinking water' },
+  { value: '2.1bn', label: 'people without access to safe drinking water' },
   { value: '505k', label: 'diarrhoeal deaths a year from unsafe drinking water' },
   { value: 'Up to 6%', label: 'of GDP at risk by 2050 in the most water-stressed regions' },
   { value: '7×', label: 'cheaper per litre than bottled water, on our own modelling' },
