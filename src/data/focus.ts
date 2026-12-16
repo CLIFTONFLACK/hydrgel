@@ -64,7 +64,7 @@ export const PILLARS: Pillar[] = [
     eyebrow: 'Purification diversity',
     title: 'One platform, many formulations',
     slogan: 'One pouch. Built to adapt to the water.',
-    line: 'Tested on bacteria so far. Other formulations are in development.',
+    line: 'Tested on bacteria so far.',
   },
 ]
 

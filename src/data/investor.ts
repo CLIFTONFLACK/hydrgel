@@ -57,7 +57,7 @@ export const MILESTONES: Milestone[] = [
     done: true,
   },
   {
-    date: '2026',
+    date: '2027',
     title: 'Pilot programme',
     body: 'Final design and ergonomic prototyping, in-field validation with pilot partners, and conversion of pilot partners into paying customers.',
     done: false,
