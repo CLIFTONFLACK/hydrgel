@@ -1,0 +1,100 @@
+name: Post news to LinkedIn
+
+# Posts each new newsroom item to the HYDRGEL LinkedIn page, through Zernio.
+#
+# The newsroom routine reads untrusted web text and writes src/data/*.ts. Those
+# files are code. So the "export" job runs them without any secret and hands over
+# plain JSON, and only the "post" job has the key. Before the key is used, the
+# "post" job checks that the script is the version that was reviewed.
+#
+# After a change to scripts/post-news-to-linkedin.mjs, "npm run test:linkedin"
+# prints the new hash for SCRIPT_SHA256.
+#
+# To stop posting: Actions tab, "Post news to LinkedIn", Disable workflow.
+
+on:
+  push:
+    branches: [main]
+    paths: ["src/data/news.ts"]
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Post for real. Leave off for a dry run that only prints the posts."
+        type: boolean
+        default: false
+
+# One run at a time, so two runs can never both find an item unposted.
+concurrency:
+  group: linkedin-news
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      fresh: ${{ steps.preview.outputs.fresh }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      # 24 runs TypeScript files directly, so the news data needs no build.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Validate the newsroom
+        run: node scripts/validate-news.mjs
+      - name: Write the news as JSON
+        run: node scripts/export-news.mjs news.json
+      # The reviewer reads this on the run page. Four spaces make each line a code
+      # block, so news text cannot change how the page looks.
+      - name: Show the posts for approval
+        id: preview
+        run: |
+          node scripts/post-news-to-linkedin.mjs news.json > preview.txt
+          {
+            echo "## Read this before you approve"
+            echo "These are all news items of the last 10 days. Items that are on LinkedIn already are not posted again."
+            echo "Two go out for each run at most, oldest first. A rejected item comes back in the next run."
+            echo "To stop an item for good, correct or remove it in src/data/news.ts and stories.ts."
+            echo
+            sed 's/^/    /' preview.txt
+          } >> "$GITHUB_STEP_SUMMARY"
+          if grep -q "^--- DRY RUN" preview.txt; then echo "fresh=true" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: news
+          path: news.json
+          retention-days: 1
+
+  post:
+    needs: export
+    if: needs.export.outputs.fresh == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # Holds ZERNIO_API_KEY. Limited to main, and a required reviewer approves each run.
+    environment: linkedin
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - uses: actions/download-artifact@v4
+        with:
+          name: news
+          path: data
+      - name: Check the script
+        env:
+          SCRIPT_SHA256: 4712602c420eddf01c74ef62731fac73fed721e7529c00804d52c837797bfa0a
+        run: echo "$SCRIPT_SHA256  scripts/post-news-to-linkedin.mjs" | sha256sum --check --strict
+      - name: Post to LinkedIn
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          PUBLISH: ${{ github.event_name == 'push' || inputs.publish }}
+        run: node scripts/post-news-to-linkedin.mjs data/news.json
