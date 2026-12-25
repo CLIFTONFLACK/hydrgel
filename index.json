@@ -1,0 +1,698 @@
+{
+  "generated_at": "2026-12-25T12:27:26.962Z",
+  "window_days": 14,
+  "cutoff_date": "2026-12-11",
+  "article_char_limit": 6000,
+  "max_articles_total": 120,
+  "dropped_over_cap": 0,
+  "feeds": [
+    {
+      "slug": "who-don",
+      "kind": "primary",
+      "format": "who-odata",
+      "name": "WHO Disease Outbreak News",
+      "url": "https://www.who.int/api/news/diseaseoutbreaknews?$select=Title,Summary,UrlName,PublicationDate&$orderby=PublicationDate%20desc&$top=25",
+      "status": 200,
+      "item_count": 0,
+      "parsed_total": 25,
+      "error": null
+    },
+    {
+      "slug": "who-news",
+      "kind": "primary",
+      "name": "WHO news",
+      "url": "https://www.who.int/rss-feeds/news-english.xml",
+      "status": 200,
+      "item_count": 0,
+      "parsed_total": 83,
+      "error": null
+    },
+    {
+      "slug": "un-news",
+      "kind": "primary",
+      "name": "UN News",
+      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "status": 200,
+      "item_count": 0,
+      "parsed_total": 30,
+      "error": null
+    },
+    {
+      "slug": "nature-water",
+      "kind": "primary",
+      "name": "Nature Water",
+      "url": "https://www.nature.com/natwater.rss",
+      "status": 503,
+      "item_count": 0,
+      "error": "HTTP 503"
+    },
+    {
+      "slug": "phys-environment",
+      "kind": "trade",
+      "name": "Phys.org environment",
+      "url": "https://phys.org/rss-feed/earth-news/environment-news/",
+      "status": 200,
+      "item_count": 9,
+      "parsed_total": 30,
+      "error": null
+    },
+    {
+      "slug": "sciencedaily-water",
+      "kind": "trade",
+      "name": "ScienceDaily water",
+      "url": "https://www.sciencedaily.com/rss/earth_climate/water.xml",
+      "status": 200,
+      "item_count": 4,
+      "parsed_total": 60,
+      "error": null
+    },
+    {
+      "slug": "sciencedaily-drought",
+      "kind": "trade",
+      "name": "ScienceDaily drought",
+      "url": "https://www.sciencedaily.com/rss/earth_climate/drought.xml",
+      "status": 200,
+      "item_count": 0,
+      "parsed_total": 60,
+      "error": null
+    },
+    {
+      "slug": "circle-of-blue",
+      "kind": "trade",
+      "name": "Circle of Blue",
+      "url": "https://www.circleofblue.org/feed/",
+      "status": 200,
+      "item_count": 3,
+      "parsed_total": 12,
+      "error": null
+    },
+    {
+      "slug": "bbc-science-env",
+      "kind": "general",
+      "name": "BBC science and environment",
+      "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "status": 200,
+      "item_count": 7,
+      "parsed_total": 42,
+      "error": null
+    },
+    {
+      "slug": "bbc-world",
+      "kind": "general",
+      "name": "BBC world",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "status": 200,
+      "item_count": 1,
+      "parsed_total": 26,
+      "error": null
+    },
+    {
+      "slug": "guardian-water",
+      "kind": "general",
+      "name": "The Guardian water",
+      "url": "https://www.theguardian.com/environment/water/rss",
+      "status": 200,
+      "item_count": 12,
+      "parsed_total": 20,
+      "error": null
+    },
+    {
+      "slug": "yahoo-news",
+      "kind": "general",
+      "name": "Yahoo News",
+      "url": "https://news.yahoo.com/rss/",
+      "status": 200,
+      "item_count": 1,
+      "parsed_total": 10,
+      "error": null
+    },
+    {
+      "slug": "aljazeera",
+      "kind": "general",
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "status": 200,
+      "item_count": 0,
+      "parsed_total": 25,
+      "error": null
+    },
+    {
+      "slug": "npr-environment",
+      "kind": "general",
+      "name": "NPR environment",
+      "url": "https://feeds.npr.org/1025/rss.xml",
+      "status": 200,
+      "item_count": 3,
+      "parsed_total": 10,
+      "error": null
+    },
+    {
+      "slug": "google-news-water",
+      "kind": "tips",
+      "fetch": false,
+      "name": "Google News water",
+      "url": "https://news.google.com/rss/search?q=%22drinking+water%22+OR+%22water+crisis%22+OR+cholera+OR+desalination+when:14d&hl=en-US&gl=US&ceid=US:en",
+      "status": 200,
+      "item_count": 12,
+      "parsed_total": 100,
+      "error": null
+    }
+  ],
+  "tips": [
+    {
+      "feed": "google-news-water",
+      "title": "The daily struggle of Sudanese families to access safe drinking water - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUDhNTG1PMHVZa19iZ0ZWbnpfdDhBaWFKTlN0V2tlREFCVWx6a2FaLTFLVTYzZE9nY0V4VnZvU1VrZ1BSUTladXNFQkdLOFlpalIxSVJhSlV0d1BReE90VTQtYXBwUEdTOTQ0TjBvMkZvdW5IcmVWaEE5THQzTmNrZE1LaDIxR3hxQ0pDRS1DcFBpRmxFX0tlRDRGT3BqMGxEczhmRmo5aWdrd0FkaFV0MEhBSTl4UdIBuwFBVV95cUxPUk5oTDlEdENNWWFNODdxc09wSnBPN3hJcU5xSFdwbFMwTXBFc0l1RDBXdmNDQWZBaE02UTFBSzlXUld2X3ZreVZmb2pjcmNUVVBDc3J2b0NScFNsR2gxMWpSMmc5T1p4WmlDZkREZmp2ZFVtUDY4MVEyTFM0dS13Yzhock5LcGY2clVrM2ZnQXR4Zzl0VVEzZlRRMHlhcjh0cndGTUV4NkVaM3lTcmpmcUYweDYzSHRTTGpB?oc=5",
+      "published": "2026-12-12"
+    },
+    {
+      "feed": "google-news-water",
+      "title": "Drinking water contaminants found above proposed limit in 12 Long Island districts as Hochul weighs bill - Newsday",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc3hmM1hobG9yU3d4OWJTVnoybTF5bzlVWXhaZmF4RDNDVndfVEZuaFBNQzlTOHQ3MXVXWkdSSEcxV3kySnJHS2JQTEZEU1phdVF0TUdqQm1VMUsxRmd0bzE3TFlyZGt6MF9RNzczMlNNMXBWR0x6cEp2akt5SXUzUWViaWI5NVE?oc=5",
+      "published": "2026-12-16"
+    },
+    {
+      "feed": "google-news-water",
+      "title": "Opinion | California missed the deadline for testing drinking water for the presence of microplastics - CalMatters",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWURXdTZ6cVhyem5QVEE5SmQ4SWYwVUZ4eVJraktVTUtxcXc2STU2eVpfSE8zNEJPRmdMNUxCdHYxUUhNMDBkWXdmbVA0bzNrR2hfeG5jb3JnR1pfdE5xdzZMQk1INlg4ZmpCR3NRcUozdDBCRlRXVFZJUUctVnE0TE9nRnhXT1pWc05maFdpX1BhMUxtbWc?oc=5",
+      "published": "2026-12-16"
+    },
+    {
+      "feed": "google-news-water",
+      "title": "Trial supports use of antibiotics to prevent cholera in children - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVUluOXA2T1o1cjZFM3RSZmF2S1piQXFDeFdSTktXWUlrRzBIQ3d6OE4tRngxVHZaWGF3ZUxyNmpsTkpZWjQxNUdORWVjU1VsbV9vVHNqUGxWS0RhNXkzNkQ3YTU1cGdCYWtqOVdBaG91dHZSRjAtdWlyQXZjZ1VLSnptQ0RoLWh6TkdUdk9OejNRZUhO?oc=5",
+      "published": "2026-12-23"
+    },
+    {
+      "feed": "google-news-water",
+      "title": "Desalination, oyster conservation among coastal issues Texas lawmakers could address in 2027 - Houston Public Media",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOempzTzZ0eElySnhZbUlQNEpMZENMRlV5R2gyQk01OXR6Q20weVJVUjhidm5hZEdyTFlJUTdkanpjQ1FRTkZDVTZhS1dSVWRkanJUT1g3Q1JQQzQzZ09DRURhMUVtN2ZUeEtWYS05QnAzZmZGN2V6djdBX2ZkOUZfby10MlRwNDZiT3pTUXY4QThFRXg1cGpEOWlsdmY0dHBxVTVESWpCVHFnWlBXUEJVVmRsdnNmaG5Xcy1UZWU5d0x4TGEtNUJzQVpvdEJZZjlHSXc2OU92NzZBN1JEUjkzbkNXRlVRelYybTh0aUlienYwMWhoZGpreHZ30gGCAkFVX3lxTE1TYVFuNmsteDJKMGdDX0FLNEwzby1naEw2SkNveGhscWxtM3VPc05IX0t5M2oyWTRJa3RLNE9EV1ZNaU9ISzY3LURVWVV2VmF3TXZMM0tqMXE1WGRQcFVvdFF3YjVZNHJfWGNjN1dHNHFTSUo4UmpXMkp4V1ZGY3ppWDZXT1czQjB0bHVuRzJKeVd1UTdlUVl3OF9lWmpaUzljTUd0UXdOdFBoWGtnc3BvQ3g2Nk5RLUN5WDdIbGZJSzNrMTJXa2tGRnRQMGhXVDBMcndEbldTbmZURG11X2RHeVB3ajBpTG1NdmNzaXduWmFkX1diMjhvZFVkZlM3aTRxZw?oc=5",
+      "published": "2026-12-24"
+    },
+    {
+      "feed": "google-news-water",
+      "title": "UNICEF Cameroon Humanitarian Flash Update No. 6 (Cholera Outbreak), 23 October to 18 December 2026 - ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTzJDSEdMdGdpTk5hZ1ZycVdEWUJ2M3h2MzBLTkpqSldST28tZ29mWGlIWUUtTlhQRUF2RnNJdUxYaXhpN1Y5OEdfMXZaZnpsRVRLSWNqZWxqZUVpRnQtYkM3eWg3WUgzbkYwTWVBb0k4RjU4ZGJMbzE3WS1HMUJhbjRNd3N4UXdFdzBXZVp5SV9OTGEtQUhNUGFqRFY3TFF0d1BVZEdwNWtIYWFVb0Jta1VuSnhPbXVCX1BpWVRfdm1wTTBfd2VKTQ?oc=5",
+      "published": "2026-12-22"
+    },
+    {
+      "feed": "google-news-water",
+      "title": "DRC: Over 400 suspected cholera cases and five deaths were recorded within a single week in South Kivu - Outbreak News Today",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YMlA1ZDk5Skp1SDVMN3otSy1FdUN2WFR1UWNaQ3RiekMxeEZwSDA1UGtTSmRhZ3BRNUYyRTJBS1A3ZEotMTM0OW9Temk1Vkw3VF96Sm1JaW9RTTZEd2pzRUVkamxKMFp4NndnMy1fdnhwYWtjNXJwOEE3RVZuUQ?oc=5",
+      "published": "2026-12-24"
+    },
+    {
+      "feed": "google-news-water",
+      "title": "Co-op students' techniques could help protect drinking water - University of Cincinnati",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYnMyZGMwMENRaFJkQmdzVjdBbUQ4NGJiSFlxX1FqZU1wY3AwU1Nvb2o1N1B6OGVZWFhESGg4d3BKVnFMOWc5N2pSNVBLbml3TThFazQ1azh4c1Z0OUpyNTdkWWFtTGZnQ2dleW9tSHpDWTlnOGdPNzlUOGFZSkh6bHNWZDdwT3FaWTlCTXJhVF9QcjBGeWhBM0ZCOVZZSlRTbVhzYUNHTzFQZG9idllscWlHTzByZUU4TkUw?oc=5",
+      "published": "2026-12-22"
+    },
+    {
+      "feed": "google-news-water",
+      "title": "How Wisconsin Watch and ProPublica untangled a California climate program’s effect on Wisconsin drinking water - Wisconsin Watch",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMlplZHdhbk1naXVQQmxwNnVTSlQ0MGlMbE12S01wVXlkQ0ktdjNNS2ZxdkdVZV9OV0RoNmRRRlJjQTJnOGJhLUc1ZVRYNURSSDA3MklESUFiazBNZmFUZ09wMU4ybVlfYV9aOE50NnFoTHk3amdrTFp0WjFWVUxzMEZKcHgxRDNaX3JDSmZMcF9reUxDQ1czLXk0RlNFcHpGeEFOWmpLQ21wazB3OTBqRTk4eVZ1NGdmeXN2azVmLTA5TEVo?oc=5",
+      "published": "2026-12-16"
+    },
+    {
+      "feed": "google-news-water",
+      "title": "New York proposes stricter drinking water standards for lead and PFAS - WaterWorld",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR2xNVWxDVUFCV2l1VmJiXzAwOFBwQWkzU2RDTlBTZnRqbnZIdzk3bzZNTk5qaVIwSnE4NEt4QjJfMklidXgzaW4xenFOMC1SQUhqMjNjeXIyRmt5b0hIaTU1TU9qUXFzWThlS0Y4NDh1eWNidzh5ZkJJMVMweTFUSjFyUTQ1Vi02QXpOa2ZISEhCWDRvcjJST1NUSlFBUG93cG9qTnFEN2N3cVpLZy01NjNYMWpTTUpaN0tYNnkyWTJ5MDRabVg5YnpVODZJTjBl?oc=5",
+      "published": "2026-12-23"
+    },
+    {
+      "feed": "google-news-water",
+      "title": "Congress sends Trump a bill that helps get clean drinking water to southeastern Colorado, again - Colorado Public Radio",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZTJSOEdsU0xTX29nRi1VRnF3Mng5enVfUzFBWUNSVWhpalBWWnRWRGgwR3dNTUlWX245NUdETUt4VkV2Z1ozMWJWZEF5Uk5jR21MczJ5djJRVWN0dW1qWHdpdlliTzFvQ2NPY1pzTFdDZ3gwZ3k1SzlacHU3aWdlb3ZWdHppNzBsbmZ0aTRn?oc=5",
+      "published": "2026-12-21"
+    },
+    {
+      "feed": "google-news-water",
+      "title": "FEMA says it's providing water trailers to Puerto Rico amid water crisis - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQUoySU8zSkk2VGJ2SVpYWWZsSHZRVXdjcEd3V1dnamFFVWprdWFsSU90bWV3ODctdUVuZkVyWXRYTUloMWNteHhUNVF5UW53M2oyeHhyZ29pMjVpcTBSQnlhRzhxWEwxNkJEQ0NzZ2xHUzl1anFWcHFoMEd2ZGE1a2ZlbkZPUnI3dktIT3VKa0ZUamo5aDJZNFVOZThlUmJ5Q1HSAacBQVVfeXFMTmVWemJMNFJvVVRNWkNybDlwb3o5V0V3VU12ZFN1WkhKdmdtY3dnUDN6SFJ2RWFzSC1GRDNQNHVMbXFIdlFSUVJRVE9JYnFQV21WZHJnbTNIUkw4RVVvd3k4REZTU3hLZTdPa2hyYUttSENHZFZNMHpnbHhLU1ZWSUpFUm8zeHZINDZpSy1SdzBSWjV4dzVJZXZOUmxLQldqcFFmY09wLXc?oc=5",
+      "published": "2026-12-24"
+    }
+  ],
+  "counts": {
+    "articles": 38,
+    "ok": 38,
+    "failed": 0
+  },
+  "items": [
+    {
+      "id": "2859af77e76e",
+      "feed": "phys-environment",
+      "feed_kind": "trade",
+      "title": "Model screens CO₂ storage scenarios faster than full-physics simulations",
+      "url": "https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html",
+      "final_url": "https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html",
+      "published": "2026-12-24",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/2859af77e76e.json"
+    },
+    {
+      "id": "6123bb61a7f0",
+      "feed": "sciencedaily-water",
+      "feed_kind": "trade",
+      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+      "final_url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+      "published": "2026-12-24",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/6123bb61a7f0.json"
+    },
+    {
+      "id": "6571b51e00d6",
+      "feed": "circle-of-blue",
+      "feed_kind": "trade",
+      "title": "Federal Great Lakes Staff Plummeted in 2025, Affecting Research, Navigation, Enforcement",
+      "url": "https://www.circleofblue.org/2026/great-lakes/federal-great-lakes-staff-plummeted-in-2025-affecting-research-navigation-enforcement/",
+      "final_url": "https://www.circleofblue.org/2026/great-lakes/federal-great-lakes-staff-plummeted-in-2025-affecting-research-navigation-enforcement/",
+      "published": "2026-12-22",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/6571b51e00d6.json"
+    },
+    {
+      "id": "853ba80b35da",
+      "feed": "bbc-science-env",
+      "feed_kind": "general",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "final_url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/853ba80b35da.json"
+    },
+    {
+      "id": "7eae0a5f76de",
+      "feed": "guardian-water",
+      "feed_kind": "general",
+      "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+      "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+      "final_url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+      "published": "2026-12-25",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/7eae0a5f76de.json"
+    },
+    {
+      "id": "3a13ab449a22",
+      "feed": "yahoo-news",
+      "feed_kind": "general",
+      "title": "Hundreds of flights canceled and thousands delayed as major storm hits holiday rush",
+      "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+      "final_url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+      "published": "2026-12-25",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/3a13ab449a22.json"
+    },
+    {
+      "id": "a112740a550d",
+      "feed": "npr-environment",
+      "feed_kind": "general",
+      "title": "California encourages Colorado River states to follow its lead",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+      "final_url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+      "published": "2026-12-25",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/a112740a550d.json"
+    },
+    {
+      "id": "cfcbdafb2758",
+      "feed": "phys-environment",
+      "feed_kind": "trade",
+      "title": "Experts call for proactive action on aging levees",
+      "url": "https://phys.org/news/2026-12-experts-proactive-action-aging-levees.html",
+      "final_url": "https://phys.org/news/2026-12-experts-proactive-action-aging-levees.html",
+      "published": "2026-12-24",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/cfcbdafb2758.json"
+    },
+    {
+      "id": "4349a8f51f50",
+      "feed": "sciencedaily-water",
+      "feed_kind": "trade",
+      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+      "final_url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+      "published": "2026-12-17",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/4349a8f51f50.json"
+    },
+    {
+      "id": "cf109c292e01",
+      "feed": "circle-of-blue",
+      "feed_kind": "trade",
+      "title": "New Farm Bill Worsens Hazards of Agriculture to Water, Land, People",
+      "url": "https://www.circleofblue.org/2026/opinion/new-farm-bill-worsens-hazards-of-agriculture-to-water-land-people/",
+      "final_url": "https://www.circleofblue.org/2026/opinion/new-farm-bill-worsens-hazards-of-agriculture-to-water-land-people/",
+      "published": "2026-12-21",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/cf109c292e01.json"
+    },
+    {
+      "id": "6cc525514830",
+      "feed": "bbc-science-env",
+      "feed_kind": "general",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "final_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/6cc525514830.json"
+    },
+    {
+      "id": "4aaf291725c1",
+      "feed": "guardian-water",
+      "feed_kind": "general",
+      "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+      "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+      "final_url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+      "published": "2026-12-22",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/4aaf291725c1.json"
+    },
+    {
+      "id": "4f23e5cb545e",
+      "feed": "npr-environment",
+      "feed_kind": "general",
+      "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+      "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+      "final_url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+      "published": "2026-12-24",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/4f23e5cb545e.json"
+    },
+    {
+      "id": "faec5476d7dd",
+      "feed": "phys-environment",
+      "feed_kind": "trade",
+      "title": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
+      "url": "https://phys.org/news/2026-12-sponge-microplastics-sunlight-recycling.html",
+      "final_url": "https://phys.org/news/2026-12-sponge-microplastics-sunlight-recycling.html",
+      "published": "2026-12-24",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/faec5476d7dd.json"
+    },
+    {
+      "id": "54444c6ff566",
+      "feed": "sciencedaily-water",
+      "feed_kind": "trade",
+      "title": "A single volcanic eruption could plunge Earth into centuries of cold",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
+      "final_url": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
+      "published": "2026-12-19",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/54444c6ff566.json"
+    },
+    {
+      "id": "0ed93a26c585",
+      "feed": "circle-of-blue",
+      "feed_kind": "trade",
+      "title": "The Cost of America’s Mega-Dairies Falls on Farmers and Rivers",
+      "url": "https://www.circleofblue.org/2026/agriculture/the-cost-of-americas-mega-dairies-falls-on-farmers-and-rivers/",
+      "final_url": "https://www.circleofblue.org/2026/agriculture/the-cost-of-americas-mega-dairies-falls-on-farmers-and-rivers/",
+      "published": "2026-12-17",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/0ed93a26c585.json"
+    },
+    {
+      "id": "0c4d583cdacd",
+      "feed": "bbc-science-env",
+      "feed_kind": "general",
+      "title": "Couple told to move caravan parked outside their flood-wrecked home",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
+      "final_url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/0c4d583cdacd.json"
+    },
+    {
+      "id": "fe1a49390fe4",
+      "feed": "guardian-water",
+      "feed_kind": "general",
+      "title": "Wessex Water faces prosecution over alleged illegal sewage discharges",
+      "url": "https://www.theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges",
+      "final_url": "https://www.theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges",
+      "published": "2026-12-22",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/fe1a49390fe4.json"
+    },
+    {
+      "id": "930ca4513773",
+      "feed": "npr-environment",
+      "feed_kind": "general",
+      "title": "A fight over drinking water boils up in Massachusetts",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6059410/a-fight-over-drinking-water-boils-up-in-massachusetts",
+      "final_url": "https://www.npr.org/2026/12/16/nx-s1-6059410/a-fight-over-drinking-water-boils-up-in-massachusetts",
+      "published": "2026-12-16",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/930ca4513773.json"
+    },
+    {
+      "id": "e5b8e3be9fd9",
+      "feed": "phys-environment",
+      "feed_kind": "trade",
+      "title": "Satellite images illustrate Arctic river patterns amid melting sea ice",
+      "url": "https://phys.org/news/2026-12-satellite-images-arctic-river-patterns.html",
+      "final_url": "https://phys.org/news/2026-12-satellite-images-arctic-river-patterns.html",
+      "published": "2026-12-23",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/e5b8e3be9fd9.json"
+    },
+    {
+      "id": "eab74a1c4288",
+      "feed": "sciencedaily-water",
+      "feed_kind": "trade",
+      "title": "Restoring Britain’s lost rainforests could slash flood peaks by 40%",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
+      "final_url": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
+      "published": "2026-12-13",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/eab74a1c4288.json"
+    },
+    {
+      "id": "36e1d42fb9e7",
+      "feed": "bbc-science-env",
+      "feed_kind": "general",
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "final_url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/36e1d42fb9e7.json"
+    },
+    {
+      "id": "19b50ca0b13d",
+      "feed": "guardian-water",
+      "feed_kind": "general",
+      "title": "What happened next: the east London housing estate where the taps ran dry",
+      "url": "https://www.theguardian.com/society/2026/dec/22/what-happened-next-the-east-london-housing-estate-where-the-taps-ran-dry",
+      "final_url": "https://www.theguardian.com/society/2026/dec/22/what-happened-next-the-east-london-housing-estate-where-the-taps-ran-dry",
+      "published": "2026-12-22",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/19b50ca0b13d.json"
+    },
+    {
+      "id": "59032299580c",
+      "feed": "phys-environment",
+      "feed_kind": "trade",
+      "title": "Smart plant combinations could make farming more resilient to climate change",
+      "url": "https://phys.org/news/2026-12-smart-combinations-farming-resilient-climate.html",
+      "final_url": "https://phys.org/news/2026-12-smart-combinations-farming-resilient-climate.html",
+      "published": "2026-12-23",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/59032299580c.json"
+    },
+    {
+      "id": "285fc822cc68",
+      "feed": "bbc-science-env",
+      "feed_kind": "general",
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "final_url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23",
+      "http_status": 200,
+      "text_chars": 5432,
+      "file": "articles/285fc822cc68.json"
+    },
+    {
+      "id": "de7eebaed2ba",
+      "feed": "guardian-water",
+      "feed_kind": "general",
+      "title": "Melbourne households could face $270 water bill hike under Jess Wilson’s sewage privatisation plan, report claims",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/melbourne-water-bill-cost-jess-wilson-coalition-sewage-privitisation-plan",
+      "final_url": "https://www.theguardian.com/australia-news/2026/dec/22/melbourne-water-bill-cost-jess-wilson-coalition-sewage-privitisation-plan",
+      "published": "2026-12-22",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/de7eebaed2ba.json"
+    },
+    {
+      "id": "3cc85b5e2d88",
+      "feed": "phys-environment",
+      "feed_kind": "trade",
+      "title": "Canada's hidden snow drought: Is winter disappearing in the Great White North?",
+      "url": "https://phys.org/news/2026-12-canada-hidden-drought-winter-great.html",
+      "final_url": "https://phys.org/news/2026-12-canada-hidden-drought-winter-great.html",
+      "published": "2026-12-23",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/3cc85b5e2d88.json"
+    },
+    {
+      "id": "7a1e7e097f16",
+      "feed": "bbc-science-env",
+      "feed_kind": "general",
+      "title": "Wales' longest drought in 20 years comes to an end",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+      "final_url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/7a1e7e097f16.json"
+    },
+    {
+      "id": "6fd07bad3550",
+      "feed": "guardian-water",
+      "feed_kind": "general",
+      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "final_url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "published": "2026-12-21",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/6fd07bad3550.json"
+    },
+    {
+      "id": "8b130da17504",
+      "feed": "phys-environment",
+      "feed_kind": "trade",
+      "title": "El Niño–linked drought robbing Mozambican farmers of livelihoods",
+      "url": "https://phys.org/news/2026-12-el-niolinked-drought-mozambican-farmers.html",
+      "final_url": "https://phys.org/news/2026-12-el-niolinked-drought-mozambican-farmers.html",
+      "published": "2026-12-23",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/8b130da17504.json"
+    },
+    {
+      "id": "91b1f5962567",
+      "feed": "guardian-water",
+      "feed_kind": "general",
+      "title": "How LA turned monster El Niño storms into a 3.3bn gallon water surplus",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/los-angeles-el-nino-rain-water",
+      "final_url": "https://www.theguardian.com/environment/2026/dec/18/los-angeles-el-nino-rain-water",
+      "published": "2026-12-18",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/91b1f5962567.json"
+    },
+    {
+      "id": "964c7570ee1d",
+      "feed": "phys-environment",
+      "feed_kind": "trade",
+      "title": "Rare cyclone pair straddles the equator, where tropical storms usually struggle to form",
+      "url": "https://phys.org/news/2026-12-rare-cyclone-pair-straddles-equator.html",
+      "final_url": "https://phys.org/news/2026-12-rare-cyclone-pair-straddles-equator.html",
+      "published": "2026-12-22",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/964c7570ee1d.json"
+    },
+    {
+      "id": "f34bdcb03d85",
+      "feed": "guardian-water",
+      "feed_kind": "general",
+      "title": "Failing water companies to become public-owned or not for profit, says Burnham",
+      "url": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan",
+      "final_url": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan",
+      "published": "2026-12-17",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/f34bdcb03d85.json"
+    },
+    {
+      "id": "360182ba169d",
+      "feed": "phys-environment",
+      "feed_kind": "trade",
+      "title": "Nepal's deadly flood is a warning for Himalayan valleys below unstable slopes, scientists say",
+      "url": "https://phys.org/news/2026-12-nepal-deadly-himalayan-valleys-unstable.html",
+      "final_url": "https://phys.org/news/2026-12-nepal-deadly-himalayan-valleys-unstable.html",
+      "published": "2026-12-22",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/360182ba169d.json"
+    },
+    {
+      "id": "444016bc26f1",
+      "feed": "guardian-water",
+      "feed_kind": "general",
+      "title": "Thames Water deliberately underinvested for years causing serious pollution, court rules",
+      "url": "https://www.theguardian.com/business/2026/dec/17/thames-water-deliberately-underinvested-pollution-court-rules-ofwat",
+      "final_url": "https://www.theguardian.com/business/2026/dec/17/thames-water-deliberately-underinvested-pollution-court-rules-ofwat",
+      "published": "2026-12-17",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/444016bc26f1.json"
+    },
+    {
+      "id": "74f6654bb9a0",
+      "feed": "guardian-water",
+      "feed_kind": "general",
+      "title": "‘I know what it means to wake up without water’: the growing crisis of scarcity",
+      "url": "https://www.theguardian.com/environment/2026/dec/14/un-water-conference-scarcity-access",
+      "final_url": "https://www.theguardian.com/environment/2026/dec/14/un-water-conference-scarcity-access",
+      "published": "2026-12-14",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/74f6654bb9a0.json"
+    },
+    {
+      "id": "4d85919c7de5",
+      "feed": "guardian-water",
+      "feed_kind": "general",
+      "title": "South East Water shelves cash plan as investors balk at regulatory uncertainty",
+      "url": "https://www.theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty",
+      "final_url": "https://www.theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty",
+      "published": "2026-12-14",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/4d85919c7de5.json"
+    },
+    {
+      "id": "05b419535a4d",
+      "feed": "guardian-water",
+      "feed_kind": "general",
+      "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
+      "final_url": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
+      "published": "2026-12-14",
+      "http_status": 200,
+      "text_chars": 6000,
+      "file": "articles/05b419535a4d.json"
+    }
+  ]
+}
